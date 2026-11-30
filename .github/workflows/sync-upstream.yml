@@ -2,8 +2,8 @@ name: Sync Upstream
 
 on:
   schedule:
-    # Every 6 hours at :17 (UTC 00:17, 06:17, 12:17, 18:17 / CST 08:17, 14:17, 20:17, 02:17)
-    - cron: '17 */6 * * *'
+    # Daily at 00:17 UTC (08:17 CST)
+    - cron: '17 0 * * *'
   workflow_dispatch:
 
 permissions:
